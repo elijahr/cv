@@ -608,31 +608,26 @@
   <!-- PROFESSIONAL SUMMARY -->
   <div class="section">
     <div class="section-title">Professional Summary</div>
-    <div class="summary-text">Software engineer with <strong>twenty years</strong> building production systems and apps in Python, JavaScript, Nim, C, and whatever else the job needed. Twelve years at StyleSeat, a B2C marketplace built on Python and Django, serving <strong>millions of users</strong>, owning the reliability, payments, and platform work the company depended on. Drove org-wide migrations under minimal guidance, including <strong>Python 2-to-3 across ~1M lines in three months with no downtime</strong>, done years before LLM coding assistants existed. Author, maintainer, and contributor to dozens of open-source libraries and tools other developers depend on, including <strong>the Nim compiler, Black, and Cython</strong>. My concurrency library lockfreequeues is <strong>part of the Nim compiler&#39;s regression suite</strong>. Titles along the way include Lead Django Developer and Senior Software Engineer II. Was on StyleSeat&#39;s formal Staff Engineer promotion track, holding their highest performance rating (&quot;Exceptional&quot;). Long tenure meant learning from the full multi-year lifecycle of product features and engineering decisions, which most engineers move on before seeing. Open to remote roles across the US.</div>
-  </div>
-
-  <!-- CORE COMPETENCIES -->
-  <div class="section">
-    <div class="section-title">Core Competencies</div>
-    <div class="competencies-grid">
-      <span class="competency-tag">Distributed Systems &amp; Reliability</span>
-      <span class="competency-tag">Python, Django &amp; Celery</span>
-      <span class="competency-tag">Platform &amp; Release Engineering</span>
-      <span class="competency-tag">AWS, Kubernetes, Terraform &amp; Docker</span>
-      <span class="competency-tag">Payments &amp; Stripe Integration</span>
-      <span class="competency-tag">Systems &amp; Compiler Programming</span>
-      <span class="competency-tag">Open-Source Maintenance</span>
-      <span class="competency-tag">AI-Assisted Engineering</span>
-      <span class="competency-tag">Mentoring &amp; Technical Leadership</span>
-      <span class="competency-tag">CI/CD, Testing &amp; Quality</span>
-      <span class="competency-tag">TypeScript &amp; React.js</span>
-    </div>
+    <div class="summary-text">Software engineer with <strong>twenty years</strong> building production systems and apps in Python, JavaScript, Nim, C, and whatever else the job needed. Twelve years at StyleSeat, a B2C marketplace built on Python and Django, serving <strong>millions of users</strong>, owning the reliability, payments, and platform work the company depended on. Drove org-wide migrations under minimal guidance, including <strong>Python 2-to-3 across ~1M lines in three months with no downtime</strong>, done years before LLM coding assistants existed. Author, maintainer, and contributor to dozens of open-source libraries and tools other developers depend on, including <strong>the Nim compiler, Black, and Cython</strong>. My concurrency library lockfreequeues is <strong>part of the Nim compiler&#39;s regression suite</strong>. Titles along the way include Lead Django Developer and Senior Software Engineer II. Was on StyleSeat&#39;s formal Staff Engineer promotion track, holding their highest performance rating (&quot;Exceptional&quot;). Long tenure meant learning from the full multi-year lifecycle of product features and engineering decisions, which most engineers move on before seeing.</div>
   </div>
 
   <!-- WORK EXPERIENCE -->
   <div class="section">
     <div class="section-title">Work Experience</div>
     <div class="job">
+  <div class="job-header">
+    <span class="job-company">Wander</span>
+    <span class="job-period">Sep 2026 - Present</span>
+  </div>
+  <div class="job-role">Product Engineer V</div>
+  <div class="job-location">Remote</div>
+  <ul>
+    <li>Backend engineer on the <strong>core property services team</strong>, building and maintaining <strong>high-throughput APIs</strong> and <strong>distributed systems</strong> in <strong>TypeScript</strong> and Python, focused on scalable service architecture, operational reliability, and data consistency.</li>
+    <li>Property platform migration: Extracting the property database and the property-listings domain out of the monorepo into standalone services, including a <strong>Property REST service</strong>. Implemented <strong>double-write</strong> across the old and new stores so both stay consistent through an eventual cutover.</li>
+    <li>Reliability: Diagnosed and fixed <strong>Redis cache timeouts</strong> in production.</li>
+  </ul>
+</div>
+  <div class="job">
   <div class="job-header">
     <span class="job-company">StyleSeat</span>
     <span class="job-period">Mar 2014 - Jun 2026</span>
@@ -669,7 +664,7 @@
   <div class="job-role">Lead Django Developer</div>
   <div class="job-location">Chicago, IL</div>
   <ul>
-    <li><strong>Led Python/Django development</strong> of client web applications at a development studio, including <strong>ZeroMQ message-passing between services</strong>, owning <strong>architecture and full-stack delivery</strong> across multiple client engagements.</li>
+    
   </ul>
 </div>
   <div class="job">
@@ -680,7 +675,7 @@
   <div class="job-role">Software Engineer</div>
   <div class="job-location">Evanston, IL</div>
   <ul>
-    <li>Built internal web applications and <strong>Python/Django data tooling</strong> supporting client engagements at an emergency-management and disaster-recovery consulting firm.</li>
+    
   </ul>
 </div>
   <div class="job">
@@ -691,7 +686,7 @@
   <div class="job-role">Software Engineer / IT Engineer</div>
   <div class="job-location">Chicago, IL</div>
   <ul>
-    <li>Developed web application features for a <strong>SaaS chemical-safety and regulatory-compliance platform</strong>, moving into software engineering from an IT and internal-tooling role.</li>
+    
   </ul>
 </div>
   </div>
@@ -720,34 +715,14 @@
   <div class="project-tech">Python, Cython, C, libclang, Parsing</div>
 </div>
   <div class="project">
-  <div class="project-title">lockfreequeues<span class="role-badge">Author</span><span class="project-badge">50+ GitHub stars</span></div>
-  <div class="project-desc">Lock-free queues for Nim (SPSC, SPMC, MPSC, MPMC), and one of the community libraries in the Nim compiler&#39;s regression suite.</div>
-  <div class="project-tech">Nim, Lock-free concurrency, Systems</div>
-</div>
-  <div class="project">
-  <div class="project-title">asdf-nim<span class="role-badge">Author</span><span class="project-badge">27+ GitHub stars</span></div>
-  <div class="project-desc">Nim plugin for the asdf version manager, providing prebuilt-binary and source installs across platforms.</div>
-  <div class="project-tech">Nim, Shell, Packaging, Cross-platform, Developer tooling</div>
+  <div class="project-title">lockfree<span class="role-badge">Author</span></div>
+  <div class="project-desc">Lock-free concurrency toolkit for Nim and C: MPMC queues, skip lists, Ctries, broadcast rings, flat combining, work-stealing task pools, 128-bit DWCAS atomics, and NEBR safe memory reclamation. Bounded ring buffers use static allocation with cache-line padded cells. Consolidates **lockfreequeues** (50+ stars, one of the community libraries in the Nim compiler&#39;s regression suite) and **nim-debra** (distributed epoch-based reclamation, DEBRA+) behind a single C ABI.</div>
+  <div class="project-tech">Nim, C99, Lock-free concurrency, Safe memory reclamation, DWCAS atomics, Systems</div>
 </div>
   <div class="project">
   <div class="project-title">ringbuf<span class="role-badge">Author</span><span class="project-badge">22+ GitHub stars</span></div>
   <div class="project-desc">Lock-free single-producer single-consumer ring buffer for Python and Cython, wrapping Boost.Lockfree so audio callbacks can hand data to Python without the GIL or allocation in the realtime path.</div>
   <div class="project-tech">Python, Cython, C++, Lock-free concurrency, Realtime audio</div>
-</div>
-  <div class="project">
-  <div class="project-title">build-farm<span class="role-badge">Author</span><span class="project-badge">17+ GitHub stars</span></div>
-  <div class="project-desc">Cross-compilation toolchain distributing builds across Docker containers with distcc, targeting non-x86 architectures without native hardware.</div>
-  <div class="project-tech">Docker, distcc, Cross-compilation, Toolchains, CI/CD</div>
-</div>
-  <div class="project">
-  <div class="project-title">axiomantic / spellbook<span class="role-badge">Author</span><span class="project-badge">AI Tooling</span></div>
-  <div class="project-desc">Multi-platform harness for AI coding assistants: skills, hooks, and a shared MCP server across Claude Code, OpenCode, Codex, and Gemini CLI. Most-starred project in the axiomantic org.</div>
-  <div class="project-tech">MCP, LLM, Developer experience, Python</div>
-</div>
-  <div class="project">
-  <div class="project-title">axiomantic / momus<span class="role-badge">Author</span><span class="project-badge">AI Tooling</span></div>
-  <div class="project-desc">AI code review packaged as a GitHub Action, running automated review on pull requests.</div>
-  <div class="project-tech">LLM, AI code review, GitHub Actions, CI/CD, Python</div>
 </div>
   <div class="project">
   <div class="project-title">tripwire (Nim) / pytest-tripwire (Python)<span class="role-badge">Author</span></div>
@@ -760,24 +735,9 @@
   <div class="project-tech">Python, C/C++, libclang, Parsing, FFI, Developer tooling</div>
 </div>
   <div class="project">
-  <div class="project-title">nim-debra<span class="role-badge">Author</span></div>
-  <div class="project-desc">Distributed epoch-based safe memory reclamation (DEBRA+) for lock-free data structures in Nim, reclaiming memory without blocking or pausing concurrent operations.</div>
-  <div class="project-tech">Nim, Lock-free concurrency, Memory management, Systems</div>
-</div>
-  <div class="project">
-  <div class="project-title">axiomantic / komputers<span class="role-badge">Author</span></div>
-  <div class="project-desc">Rust bindings for the Kompute GPU compute framework.</div>
-  <div class="project-tech">Rust, GPU compute, Vulkan, FFI</div>
-</div>
-  <div class="project">
   <div class="project-title">nim-typestates<span class="role-badge">Author</span></div>
   <div class="project-desc">Compile-time state machine validation for Nim: invalid state transitions fail to compile rather than surfacing at runtime.</div>
   <div class="project-tech">Nim, Type systems, Compile-time programming, Static verification</div>
-</div>
-  <div class="project">
-  <div class="project-title">sonoscope<span class="role-badge">Author</span><span class="project-badge">Audio Tooling</span></div>
-  <div class="project-desc">Audio-QA harness for audio plugins, driving parameters to rendered wav and on to analysis JSON for automated regression testing of DSP output.</div>
-  <div class="project-tech">DSP, Audio analysis, Test automation, Python</div>
 </div>
   <div class="project">
   <div class="project-title">PebbleOS port to the Bangle.js 2<span class="role-badge">Contributor</span><span class="project-badge">Embedded</span></div>
@@ -785,9 +745,34 @@
   <div class="project-tech">Embedded C, Firmware, RTOS, nRF52840, BLE</div>
 </div>
   <div class="project">
-  <div class="project-title">Nord Modular G2 emulation<span class="role-badge">Author &amp; Contributor</span><span class="project-badge">Emulation / DSP</span></div>
-  <div class="project-desc">Extending the gearmulator DSP56k emulator to emulate the Clavia Nord Modular G2 synthesizer. Spans an MCF5307 ColdFire core and ISP1181 device model in Nim, an MC68331 emulator in C++, firmware extraction and patch analysis tooling, and the dsp56300 emulator core.</div>
-  <div class="project-tech">C++, Nim, DSP56k, ColdFire, MC68331, Emulation, Reverse engineering, Firmware, Realtime audio</div>
+  <div class="project-title">dsp56300-nim<span class="role-badge">Author</span><span class="project-badge">Emulation / DSP</span></div>
+  <div class="project-desc">Clean-room MIT-licensed Motorola DSP56300 / DSP56311 CPU core and peripheral emulator in Nim, exposed through a canonical pure C11 ABI. Covers the 56-bit Data ALU with fractional multiply-accumulate, non-restoring division and saturation, the 24-bit X/Y/P memory spaces, the address-generation unit with modulo and reverse-carry addressing, and the program control unit.</div>
+  <div class="project-tech">Nim, C11, DSP56300, Fixed-point DSP, CPU emulation, Clean-room implementation</div>
+</div>
+  <div class="project">
+  <div class="project-title">axiomantic / coldfire<span class="role-badge">Author</span><span class="project-badge">Emulation</span></div>
+  <div class="project-desc">Cycle-accurate from-scratch emulator for the Freescale ColdFire family (MCF5407, MCF5307, MCF5249), including the processor in the Clavia Nord Modular G2, plus a model of the Philips ISP1181 USB device controller. Core written in Nim, exposed to C and C++ as a static library and header via CMake. Includes a GDB remote stub that attaches real GDB to the emulated processor for breakpoint and watchpoint debugging of firmware.</div>
+  <div class="project-tech">Nim, C, C++, CMake, ColdFire V4, CPU emulation, Cycle-accurate emulation, USB device models, GDB remote protocol</div>
+</div>
+  <div class="project">
+  <div class="project-title">Nord Modular G2 emulation<span class="role-badge">Contributor</span><span class="project-badge">Emulation / DSP</span></div>
+  <div class="project-desc">In progress, not yet upstreamed. Contributing Clavia Nord Modular G2 support to the gearmulator and dsp56300 emulators: the G2 device library and its JUCE plugin, firmware extraction, disassembly and patch-analysis tooling, and a hardware-behaviour test suite, driven by the ColdFire core above.</div>
+  <div class="project-tech">C++, JUCE, DSP56k, Emulation, Reverse engineering, Firmware, Realtime audio</div>
+</div>
+  <div class="project">
+  <div class="project-title">naganim<span class="role-badge">Author</span></div>
+  <div class="project-desc">Bidirectional Nim and Python bridge over abi3 / abi3t, CFFI and lock-free asyncio, targeting CPython 3.11-3.15 including the free-threaded PEP 703 builds, and PyPy. Built on lockfree and headerkit.</div>
+  <div class="project-tech">Nim, Python, abi3, CFFI, Free-threaded CPython, Lock-free concurrency</div>
+</div>
+  <div class="project">
+  <div class="project-title">anynng<span class="role-badge">Author</span></div>
+  <div class="project-desc">Pure-Nim implementation of the NNG v2.1.0 scalability protocols, compiling to C, JavaScript and WebAssembly, across TCP, TLS, WebSocket, IPC, UDP and in-process transports.</div>
+  <div class="project-tech">Nim, C, JavaScript, WebAssembly, NNG, Network protocols</div>
+</div>
+  <div class="project">
+  <div class="project-title">renimble<span class="role-badge">Author</span></div>
+  <div class="project-desc">Automated dependency updater for Nim projects, with first-class `.nimble` and `nimble.lock` tracking, version resolution and grouped pull requests, published to the GitHub Actions Marketplace. Fills a gap Dependabot and Renovate do not cover.</div>
+  <div class="project-tech">Nim, GitHub Actions, Dependency management, CI/CD</div>
 </div>
   <div class="project">
   <div class="project-title"></div>
